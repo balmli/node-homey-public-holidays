@@ -4,7 +4,7 @@
   "description": "Public holidays",
   "main": "app.js",
   "scripts": {
-    "create": "ts-node create.ts"
+    "create": "tsx create.ts"
   },
   "author": "Bjørnar Almli",
   "license": "ISC",
@@ -12,8 +12,7 @@
     "date-holidays": "^3.37.0"
   },
   "devDependencies": {
-    "@types/node": "^16.11.12",
-    "ts-node": "^10.7.0",
-    "typescript": "^4.6.4"
+    "@types/node": "^24.19.4",
+    "tsx": "^4.23.15"
   }
 }
