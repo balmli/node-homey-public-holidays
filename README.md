@@ -55,7 +55,7 @@ The `Update and publish holidays` GitHub Actions workflow runs on the first day 
 1. Bumps the package's patch version.
 2. Runs the test suite.
 3. Commits the generated data and lockfile changes to `main`.
-4. Publishes the new version to GitHub Packages.
+4. Publishes the new version to npm (https://www.npmjs.com/package/@balmli/homey-public-holidays) with trusted publishing.
 
 The workflow uses the repository's automatically provided `GITHUB_TOKEN`; no npm token secret is required.
 
